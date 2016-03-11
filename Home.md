@@ -13,7 +13,7 @@ Basic Guide:
 
 
 #Tracker Requirements
-[https://wiki.theory.org/BitTorrentSpecification#Tracker_Request_Parameters(https://wiki.theory.org/BitTorrentSpecification#Tracker_Request_Parameters)
+[https://wiki.theory.org/BitTorrentSpecification#Tracker_Request_Parameters](https://wiki.theory.org/BitTorrentSpecification#Tracker_Request_Parameters)
 
 #Tracker Response
 [https://wiki.theory.org/BitTorrentSpecification#Tracker_Response](https://wiki.theory.org/BitTorrentSpecification#Tracker_Response)
