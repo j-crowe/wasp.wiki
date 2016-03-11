@@ -11,3 +11,9 @@ Basic Guide:
 1. source venv/bin/activate
 2. pip install -r req.pip
 
+
+#Tracker Requirements
+[https://wiki.theory.org/BitTorrentSpecification#Tracker_Request_Parameters(https://wiki.theory.org/BitTorrentSpecification#Tracker_Request_Parameters)
+
+#Tracker Response
+[https://wiki.theory.org/BitTorrentSpecification#Tracker_Response](https://wiki.theory.org/BitTorrentSpecification#Tracker_Response)
